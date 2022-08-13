@@ -51,6 +51,7 @@ export const signInWithGoogle = () => {
 
 3. In the `pages` folder add the following to `index.tsx`
 ```
+import { signInWithGoogle } from '../components/firebase-config'
 <div>
     <button onClick={ signInWithGoogle }>Sign In</button>
 </div>
