@@ -48,3 +48,16 @@ export const signInWithGoogle = () => {
     });
 }
 ```
+
+3. In the `pages` folder add the following to `index.tsx`
+```
+<div>
+    <button onClick={ signInWithGoogle }>Sign In</button>
+</div>
+```
+
+4. In the terminal run `npm build`.
+
+5. Run `npm start`, navigate to `localhost:3000` in the browser, click on login to check it works.
+
+6. Push to GitHub.
